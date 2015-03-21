@@ -14,6 +14,10 @@
       // The id of the user who administered the vaccination.
       "provider_id": "BBBB",
 
+      // The id of the person who scheduled the vaccination.
+      // only available if the vaccine was scheduled before provision.
+      "scheduler_id": "CCCC",
+
       // Name of the vaccine.
       "name": "DPT",
       
