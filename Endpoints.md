@@ -5,7 +5,7 @@
 Accepts:    
 GET, POST 
 
-
+##### PUT (modifies) a vaccination for a patient. DELETEs a vaccination for a patient. 
 ```
 /vaccinations/:vaccinationid 
 ``` 
