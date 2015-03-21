@@ -12,14 +12,14 @@ GET, POST
 Accepts:    
 PUT, DELETE  
 
-
+##### Gets a list of vaccinations/drugs with relevant information... dose/route/unit etc... 
 ```
 /vaccines
 ```  
 Accepts:  
 GET
 
-
+##### GETs and adverse reaction. POST (creates) an adverse reaction. PUT (modifies) and adverse reaction. 
 ```
 /vaccinations/patient/:pateientid/adverse_reactions
 ```
