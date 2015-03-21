@@ -29,8 +29,17 @@
 
       // Whether the vaccination has been given to the patient.
       "administered": true,
+
+      "administration_date": "2014-10-01",
+      "scheduled_date": "2014-10-01",
+      "scheduled": false,
+      "body_site_administered": "Site",
+      "dose_number": 1,
+      "lot_number": 1000,
+      "manufacture_date": "2014-01-01",
+      "expiry_date": "2016-01-01"
       
-      // Whether an adverse reaction occured and the details.
+      // Whether an adverse reaction occurred and the details.
       "adverse_reaction": true,
       "reaction_details": {
           "date": "2014-10-01",
@@ -41,15 +50,7 @@
           "expiry_date": "2015-01-01",
           "manufacture_date": "2013-01-01"
           },
-      "administration_date": "2014-10-01",
 
-      "scheduled_date": "2014-10-01",
-      "scheduled": false,
-      "body_site_administered": "Site",
-      "dose_number": 1,
-      "lot_number": 1000,
-      "manufacture_date": "2014-01-01",
-      "expiry_date": "2016-01-01"
 
     }
 ```
