@@ -2,7 +2,14 @@
 /vaccinations/patient/:patientid 
 ``` 
 Accepts:    
-GET, POST, PUT, DELETE  
+GET, POST 
+
+
+```
+/vaccinations/:vaccinationid 
+``` 
+Accepts:    
+PUT, DELETE  
 
 
 ```
