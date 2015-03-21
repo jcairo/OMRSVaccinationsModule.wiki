@@ -1,4 +1,4 @@
-```json
+```javascript
     {
       // The unique id assigned to this vaccination 
       // in the vaccinations table. This will not be present
