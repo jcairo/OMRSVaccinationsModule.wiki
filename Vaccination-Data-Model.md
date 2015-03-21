@@ -23,6 +23,7 @@
       
       // Can potentially be a range (ex. Birth to 1 yo)
       "indication": "2 mo",
+      
       "dose": 0.1,
       "dosing_unit": "ml",
       "route": "outer thigh",
