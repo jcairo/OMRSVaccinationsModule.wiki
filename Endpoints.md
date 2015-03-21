@@ -1,19 +1,19 @@
 ```
 /vaccinations/patient/:patientid 
 ``` 
-TAKES:  
+Accepts:    
 GET, POST, PUT, DELETE  
 
 ```
 /vaccines
 ```  
-TAKES:
+Accepts:  
 GET
 
 ```
 /vaccinations/adverse_reactions/:patientid
 ```
-TAKES:
+Accepts:  
 GET, POST, PUT
 
 
