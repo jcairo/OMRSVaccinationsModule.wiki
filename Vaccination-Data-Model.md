@@ -1,15 +1,32 @@
 ```
     {
-      // The unique id assigned to this vaccination in the vaccinations table.
+      // The unique id assigned to this vaccination 
+      // in the vaccinations table. This will not be present
+      // if the vaccination is a template, and has no details
+      // entered.
+      // As soon as the provider adds any details to the template
+      // we will assign an id to the vaccination.
       "_id": "54f88ccdefe294237482eb5f",
+        
+      // A reference to the template in the vaccines/drug table.     
+      "_template_id": "1000", 
+
       // The id of the user who administered the vaccination.
       "provider_id": "BBBB",
+
+      // Name of the vaccine.
       "name": "DPT",
+      
+      // Can potentially be a range (ex. Birth to 1 yo)
       "indication": "2 mo",
       "dose": 0.1,
       "dosing_unit": "ml",
       "route": "outer thigh",
+
+      // Whether the vaccination has been given to the patient.
       "administered": true,
+      
+      // Whether an adverse reaction occured and the details.
       "adverse_reaction": true,
       "reaction_details": {
           "date": "2014-10-01",
@@ -21,6 +38,7 @@
           "manufacture_date": "2013-01-01"
           },
       "administration_date": "2014-10-01",
+
       "scheduled_date": "2014-10-01",
       "scheduled": false,
       "body_site_administered": "Site",
@@ -28,5 +46,6 @@
       "lot_number": 1000,
       "manufacture_date": "2014-01-01",
       "expiry_date": "2016-01-01"
+
     }
 ```
