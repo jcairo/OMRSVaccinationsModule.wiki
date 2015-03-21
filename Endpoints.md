@@ -1,3 +1,4 @@
+### GETs a list of all vaccinations for a patient. POST (creates) new vaccinations.  
 ```
 /vaccinations/patient/:patientid 
 ``` 
