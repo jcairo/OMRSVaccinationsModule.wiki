@@ -1,6 +1,8 @@
 ```
     {
+      // The unique id assigned to this vaccination in the vaccinations table.
       "_id": "54f88ccdefe294237482eb5f",
+      // The id of the user who administered the vaccination.
       "provider_id": "BBBB",
       "name": "DPT",
       "indication": "2 mo",
