@@ -12,4 +12,8 @@
     "dose_number": 1,
     "dosing_unit": "ml",
     "route": "outer thigh"
+    
+    // Indicates whether this vaccine is a routine vaccination
+    // received by all patients.
+    "template": true
 }
