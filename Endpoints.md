@@ -11,7 +11,7 @@ Accepts:
 GET
 
 ```
-/vaccinations/adverse_reactions/:patientid
+/vaccinations/patient/:pateientid/adverse_reactions
 ```
 Accepts:  
 GET, POST, PUT
