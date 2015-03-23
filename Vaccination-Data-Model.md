@@ -8,10 +8,11 @@
       // we will assign an id to the vaccination.
       "_id": "54f88ccdefe294237482eb5f",
         
-      // A reference to the template in the vaccines/drug table.   
-      // This acts a proxy for whether the vaccine is routine/scheduled
-      // or not. If the property isn't present its non-routine/non-scheduled.  
-      "_template_id": "1000", 
+      // A reference to the vaccine the vaccination is associated with.    
+      "_vaccine_id": "1000", 
+      
+      // whether the vaccine is routine/scheduled vaccine or non-routine.
+      "routine": true,
 
       // The id of the user who administered the vaccination.
       "provider_id": "BBBB",
