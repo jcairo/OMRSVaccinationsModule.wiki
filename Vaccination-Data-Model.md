@@ -4,7 +4,8 @@
       // in the vaccinations table. This will not be present
       // if the vaccination is a template, and has no details
       // associated.
-      // If provider adds information to the template, such as scheduled date,
+      // If provider adds information to the template, 
+      //such as scheduled date,
       // we will assign an id to the vaccination.
       "_id": "54f88ccdefe294237482eb5f",
         
