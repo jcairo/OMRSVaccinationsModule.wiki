@@ -30,14 +30,14 @@
       
       "dose": 0.1,
       "dosing_unit": "ml",
-      "route": "outer thigh",
+      "route": "intra dermal",
 
       // Whether the vaccination has been given to the patient.
       "administered": true,
 
       "administration_date": "2014-10-01",
       "scheduled_date": "2014-10-01",
-      "body_site_administered": "Site",
+      "body_site_administered": "outer thigh",
       
       // The number in a sequence of vaccinations of this type.
       // ex. is this the first/second/third Polio vaccination.
