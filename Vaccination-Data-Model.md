@@ -49,8 +49,8 @@
       // Whether an adverse reaction occurred and the details.
       "adverse_reaction": true,
       "reaction_details": {
-          "_id": "ABCDE",
-          "_vaccination_id": 54f88ccdefe294237482eb5f,
+          "_id": "54f88ccdefe294237482eaaa",
+          "_vaccination_id": "54f88ccdefe294237482eb5f",
           "date": "2014-10-01",
           "adverse_event": "162265",
           "grade": "160754",
