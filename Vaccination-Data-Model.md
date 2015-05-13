@@ -13,7 +13,7 @@
       "_vaccine_id": "1000", 
       
       // whether the vaccine is routine/scheduled vaccine or non-routine.
-      "routine": false,
+      "scheduled": false,
 
       // The id of the user who administered the vaccination.
       "provider_id": "BBBB",
