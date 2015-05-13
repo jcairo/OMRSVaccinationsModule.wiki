@@ -36,6 +36,7 @@
       // ex. is this the first/second/third Polio vaccination.
       "dose_number": 1,
       "lot_number": 1000,
+      "manufacturer": "P. Corp",
       "manufacture_date": "2014-01-01",
       "expiry_date": "2016-01-01"
       
