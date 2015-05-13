@@ -15,5 +15,5 @@
     
     // Indicates whether this vaccine is a routine vaccination
     // received by all patients.
-    "template": true
+    "scheduled": true
 }
